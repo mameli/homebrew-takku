@@ -1,6 +1,6 @@
 cask "takku" do
-  version "1.21.1"
-  sha256 "c99ae2b94c5b3e647d080299691dba2a5f122775e74da8c6de550b992900b751"
+  version "1.21.2"
+  sha256 "67c28331c7af5e97f1513d4004a61a25772c81e6b67433c11d762c760ff9725c"
 
   url "https://github.com/mameli/Takku/releases/download/v#{version}/Takku-#{version}.dmg"
   name "Takku"
